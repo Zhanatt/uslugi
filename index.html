@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сайты, Telegram-боты и презентации для бизнеса — Бишкек</title>
+<meta name="claude:search" content="Лендинг фрилансера: сайты, Telegram-боты и презентации для бизнеса. Тёмный дизайн с ярким салатовым акцентом, макет телефона с чатом бота, карточки услуг, тарифы в сомах, шаги работы, частые вопросы и кнопка связи в Telegram.">
+<meta name="description" content="Делаю сайты, Telegram-ботов и презентации для компаний. Цены, сроки, связь в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0d10;--bg2:#14161b;--card:#181a20;--line:#262932;--ink:#f3f4f6;--mut:#9aa0ab;--acc:#c8f542;--acc-ink:#0c0d10}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.logo,.price{font-family:Unbounded,Manrope,system-ui,sans-serif}
+nav{position:sticky;top:0;z-index:5;background:rgba(12,13,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:16px;text-decoration:none}
+.logo b{color:var(--acc)}
+.links{display:flex;gap:24px}
+.links a{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:14px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.a{background:var(--acc);color:var(--acc-ink)}
+.btn.o{border:1px solid var(--line);background:var(--bg2)}
+.btn.s{min-height:40px;padding:0 16px;font-size:14px;border-radius:12px}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+.hero{padding:64px 0 72px;background:radial-gradient(60% 70% at 85% 30%,rgba(200,245,66,.13),transparent 70%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--mut);margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(200,245,66,.18)}
+h1{font-size:clamp(32px,5.4vw,58px);line-height:1.05;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+h1 span{color:var(--acc)}
+.lead{font-size:18px;color:var(--mut);margin:0 0 30px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px}
+.facts div{font-size:14px;color:var(--mut)}
+.facts b{display:block;font-family:Unbounded,sans-serif;font-size:22px;color:var(--ink)}
+
+.phone{justify-self:center;width:min(100%,320px);aspect-ratio:9/18;border-radius:44px;background:#000;padding:12px;border:1px solid #333;box-shadow:0 40px 80px -30px rgba(200,245,66,.35),0 30px 60px rgba(0,0,0,.6);transform:rotate(3deg)}
+.scr{height:100%;border-radius:34px;background:#17212b;display:flex;flex-direction:column;overflow:hidden;font-size:14px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;background:#232e3c}
+.ava{width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-weight:800}
+.top b{display:block;font-size:14px}
+.top small{color:#7f91a4;font-size:12px}
+.chat{flex:1;padding:14px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end}
+.m{max-width:85%;padding:8px 12px;border-radius:14px 14px 14px 4px;background:#182533;color:#e9eef3;opacity:0;animation:in .5s forwards}
+.m.me{align-self:flex-end;background:#2b5278;border-radius:14px 14px 4px 14px}
+.kb{display:grid;grid-template-columns:1fr 1fr;gap:6px;opacity:0;animation:in .5s forwards}
+.kb span{background:#243447;border-radius:8px;padding:8px;text-align:center;font-size:13px}
+.m:nth-child(1){animation-delay:.3s}.kb{animation-delay:.9s}.m:nth-child(3){animation-delay:1.6s}.m:nth-child(4){animation-delay:2.3s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+section{padding:80px 0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,40px);line-height:1.1;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 40px;font-size:17px;max-width:620px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;transition:border-color .2s}
+.card:hover{border-color:#3a3f4b}
+.ic{width:52px;height:52px;border-radius:14px;background:rgba(200,245,66,.12);display:grid;place-items:center;margin-bottom:20px}
+.ic svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:19px;margin:0 0 10px;font-weight:700}
+.card p{margin:0;color:var(--mut)}
+ul.ok{list-style:none;padding:0;margin:16px 0 0}
+ul.ok li{position:relative;padding-left:28px;margin:8px 0;color:#c9cdd4;font-size:15px}
+ul.ok li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%230c0d10' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px}
+
+.tar{display:flex;flex-direction:column}
+.tar .price{font-size:28px;font-weight:800;margin:6px 0 4px}
+.tar .price small{font-size:15px;color:var(--mut);font-weight:500;font-family:Manrope,sans-serif}
+.tar .btn{margin-top:auto}
+.tar ul.ok{margin-bottom:24px}
+.tar.hl{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.tar.hl p,.tar.hl .price small,.tar.hl ul.ok li{color:#2a3108}
+.tar.hl ul.ok li::before{background-color:var(--acc-ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23c8f542' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.tar.hl .btn{background:var(--acc-ink);color:var(--acc)}
+.tag{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--acc-ink);color:var(--acc);margin-bottom:14px}
+
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{counter-increment:s;padding:28px;border-radius:22px;border:1px solid var(--line);background:var(--card)}
+.step::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--acc-ink);font:800 18px Unbounded,sans-serif;margin-bottom:18px}
+.step h3{font-size:17px;margin:0 0 8px}
+.step p{margin:0;color:var(--mut);font-size:15px}
+
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;color:var(--acc);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--mut)}
+
+.final{text-align:center;padding:72px 24px;border-radius:32px;background:linear-gradient(135deg,#1c2410,#12140f);border:1px solid #33401a}
+.final h2{margin-bottom:14px}
+.final .sub{margin:0 auto 30px}
+.final .cta{justify-content:center}
+footer{padding:32px 0 100px;color:var(--mut);font-size:14px;text-align:center}
+.float{position:fixed;right:16px;bottom:16px;z-index:6;width:60px;height:60px;border-radius:50%;background:#2aabee;display:grid;place-items:center;box-shadow:0 10px 30px rgba(42,171,238,.45)}
+.float svg{width:30px;height:30px;fill:#fff}
+
+@media(max-width:860px){
+  .hero{padding:40px 0 56px}
+  .hero .w{grid-template-columns:minmax(0,1fr);gap:40px}
+  .phone{width:min(78%,280px)}
+  .links{display:none}
+  section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.m,.kb{opacity:1}}
+</style>
+</head>
+<body>
+
+<nav><div class="w">
+  <a class="logo" href="#top">Сайты<b>·</b>Боты<b>·</b>Слайды</a>
+  <div class="links"><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#how">Как работаем</a><a href="#faq">Вопросы</a></div>
+  <a class="btn a s" href="https://t.me/elielizh">Написать</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div>
+    <div class="pill"><i></i>Принимаю заказы · Бишкек и онлайн</div>
+    <h1>Сайты, Telegram-боты и презентации <span>для вашего бизнеса</span></h1>
+    <p class="lead">Сделаю сайт, через который приходят заявки, бота, который отвечает клиентам вместо вас, и презентацию, которую не стыдно показать партнёру.</p>
+    <div class="cta">
+      <a class="btn a" href="https://t.me/elielizh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>Обсудить проект</a>
+      <a class="btn o" href="#prices">Посмотреть цены</a>
+    </div>
+    <div class="facts">
+      <div><b>от 2 000 сом</b>презентация</div>
+      <div><b>от 4 000 сом</b>сайт или бот</div>
+      <div><b>50 / 50</b>оплата по шагам</div>
+    </div>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="scr">
+    <div class="top"><div class="ava">B</div><div><b>Бот вашей компании</b><small>бот</small></div></div>
+    <div class="chat">
+      <div class="m">Здравствуйте! Чем можем помочь?</div>
+      <div class="kb"><span>Каталог</span><span>Цены</span><span>Записаться</span><span>Связаться</span></div>
+      <div class="m me">Записаться</div>
+      <div class="m">Выберите удобный день, и мы перезвоним для подтверждения.</div>
+    </div>
+  </div></div>
+</div></header>
+
+<section id="services"><div class="w">
+  <h2>Что я делаю</h2>
+  <p class="sub">Три услуги для малого бизнеса: магазинов, кафе, салонов, мастерских и компаний.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+      <h3>Сайты</h3>
+      <p>Одностраничные и простые многостраничные сайты. Кнопки WhatsApp и звонка, хорошо смотрятся на телефоне.</p>
+      <ul class="ok"><li>О компании, услуги, цены</li><li>Форма заявки в WhatsApp или Telegram</li><li>Карта и контакты</li></ul>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M15 11h.01M9.5 14.5c1.4 1 3.6 1 5 0"/></svg></div>
+      <h3>Telegram-боты</h3>
+      <p>Бот принимает заявки и записи, показывает каталог и отвечает на частые вопросы круглосуточно.</p>
+      <ul class="ok"><li>Заявки приходят вам в Telegram</li><li>Каталог товаров и услуг</li><li>Запись и уведомления</li></ul>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M7 12l3-3 2 2 4-4"/></svg></div>
+      <h3>Презентации</h3>
+      <p>Коммерческое предложение, отчёт, питч для инвестора. Структура, дизайн и анимация.</p>
+      <ul class="ok"><li>Соберу из вашего текста или таблиц</li><li>Анимация появления</li><li>PowerPoint и PDF</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="prices"><div class="w">
+  <h2>Цены</h2>
+  <p class="sub">Точную сумму назову после короткого разговора о задаче. Скрытых платежей нет.</p>
+  <div class="grid">
+    <div class="card tar">
+      <h3>Презентация</h3>
+      <div class="price">2 000–3 000 <small>сом</small></div>
+      <p>до 12 слайдов</p>
+      <ul class="ok"><li>Дизайн под ваш бренд</li><li>Анимация</li><li>PowerPoint + PDF</li></ul>
+      <a class="btn o" href="https://t.me/elielizh">Заказать</a>
+    </div>
+    <div class="card tar hl">
+      <span class="tag">Быстрый старт</span>
+      <h3>Сайт-визитка</h3>
+      <div class="price">от 4 000 <small>сом</small></div>
+      <p>одна страница</p>
+      <ul class="ok"><li>Услуги, цены, контакты</li><li>Кнопки WhatsApp и звонка</li><li>Адаптация под телефон</li></ul>
+      <a class="btn" href="https://t.me/elielizh">Заказать</a>
+    </div>
+    <div class="card tar">
+      <h3>Telegram-бот</h3>
+      <div class="price">от 4 000 <small>сом</small></div>
+      <p>заявки, запись, каталог</p>
+      <ul class="ok"><li>Меню с кнопками</li><li>Заявки вам в Telegram</li><li>Помогу запустить</li></ul>
+      <a class="btn o" href="https://t.me/elielizh">Заказать</a>
+    </div>
+    <div class="card tar">
+      <h3>Сайт на 3–5 страниц</h3>
+      <div class="price">от 8 000 <small>сом</small></div>
+      <p>для компании или магазина</p>
+      <ul class="ok"><li>Отдельные страницы услуг</li><li>Форма заявки</li><li>Адаптация под телефон</li></ul>
+      <a class="btn o" href="https://t.me/elielizh">Заказать</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="how"><div class="w">
+  <h2>Как работаем</h2>
+  <p class="sub">Всё общение в Telegram, можно голосовыми.</p>
+  <div class="steps">
+    <div class="step"><h3>Пишете задачу</h3><p>Что нужно и для какого бизнеса. Если есть примеры, которые нравятся, присылайте.</p></div>
+    <div class="step"><h3>Цена и срок</h3><p>Называю точную сумму и дату. Вы вносите половину.</p></div>
+    <div class="step"><h3>Первый вариант</h3><p>Показываю результат, вносим правки вместе.</p></div>
+    <div class="step"><h3>Сдача</h3><p>Вы оплачиваете вторую половину и получаете готовую работу.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="faq"><div class="w faq">
+  <h2>Частые вопросы</h2>
+  <details><summary>Сколько времени занимает работа?</summary><p>Зависит от объёма. Точный срок называю до начала работы, после того как узнаю задачу.</p></details>
+  <details><summary>Можно посмотреть примеры?</summary><p>Да, напишите в Telegram, пришлю работы, похожие на вашу задачу.</p></details>
+  <details><summary>Что нужно от меня?</summary><p>Название, логотип, если есть, тексты или хотя бы список услуг, цены и контакты. Если текстов нет, помогу написать.</p></details>
+  <details><summary>Работаете только с Бишкеком?</summary><p>Нет, всё делается онлайн, можно из любого города.</p></details>
+</div></section>
+
+<section><div class="w">
+  <div class="final">
+    <h2>Обсудим ваш проект?</h2>
+    <p class="sub">Напишите в Telegram, что нужно сделать. Отвечу и назову цену.</p>
+    <div class="cta">
+      <a class="btn a" href="https://t.me/elielizh">Написать в Telegram</a>
+      <a class="btn o" href="https://wa.me/996703170304">WhatsApp 0703 170 304</a>
+    </div>
+  </div>
+</div></section>
+
+<footer>Сайты, Telegram-боты и презентации · Бишкек</footer>
+
+<a class="float" href="https://t.me/elielizh" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg></a>
+
+</body>
+</html>
